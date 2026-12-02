@@ -1,0 +1,17 @@
+# VoxPilot runtime dependencies.
+# Install with:  pip install -r requirements.txt
+# (or install the whole app with:  pip install .)
+
+vosk>=0.3.45          # offline speech recognition
+sounddevice>=0.4.6    # microphone access (needs PortAudio on Linux: libportaudio2 / portaudio)
+PyYAML>=6.0           # config file
+psutil>=5.9           # battery, CPU/RAM info, closing apps
+pyttsx3>=2.90; sys_platform == "win32"   # Windows voice (SAPI5)
+
+# Optional - only if you use Claude as the AI brain:
+# anthropic
+#
+# Optional - taskbar pause/resume icon (ui.tray: true):
+# PySide6-Essentials      # Linux (KDE, GNOME, Wayland) and Windows
+# pystray                 # lighter alternative for Windows / macOS / X11
+# Pillow                  #   (needed together with pystray)
